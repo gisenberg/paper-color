@@ -1,0 +1,7 @@
+.pio/
+.vscode/
+include/wifi_config.h
+.DS_Store
+include/generated/*_wav.h
+include/generated/doom_splash_image.h
+include/generated/ragdoll_cat_image.h
